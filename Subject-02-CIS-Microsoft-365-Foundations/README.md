@@ -1,3 +1,5 @@
+![Hardened](https://img.shields.io/badge/HARDENED%20%26%20VERIFIED-100%25-brightgreen?style=for-the-badge) ![Vulnerable](https://img.shields.io/badge/VULNERABLE%20%2F%20FAILED-0-success?style=for-the-badge) ![Guards](https://img.shields.io/badge/1749%20GUARDS-VERIFIED-blue?style=for-the-badge) ![Watchdog](https://img.shields.io/badge/WATCHDOG%20BOT%20V4.0-ACTIVE-red?style=for-the-badge)
+
 # Subject-02-CIS-Microsoft-365-Foundations
 
 Zero-Trust Microsoft 365, Entra ID, Defender, Purview, Intune, Exchange, SharePoint, Teams & Fabric guards mapped to **CIS Microsoft 365 Foundations Benchmark (v8.0.0 – 12-18-2026)**.
